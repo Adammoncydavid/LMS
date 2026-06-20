@@ -1,0 +1,14 @@
+node_modules/
+out/
+dist/
+dist-electron/
+.vscode/
+.idea/
+.DS_Store
+*.log
+*.sqlite
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+library.db
